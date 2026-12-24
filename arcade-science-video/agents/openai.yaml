@@ -1,0 +1,4 @@
+interface:
+  display_name: "像素街机科普"
+  short_description: "把科学原理变成能看懂的像素闯关，生成竖屏短片、封面和源码"
+  default_prompt: "用 $arcade-science-video 做一期回声测距，先闯关再回放原理，输出完整竖屏视频。"
