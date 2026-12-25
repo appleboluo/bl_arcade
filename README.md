@@ -2,7 +2,7 @@
 
 用游戏里的动作解释一个科学现象。血管破了，先看血小板赶来堵缺口，再看纤维蛋白织网加固。电子过不了墙，就让玩家试着换一堵更薄的墙。
 
-[**下载完整 Skill**](packages/arcade-science-video.zip) · [**查看发布包**](https://github.com/appleboluo/arcade-science-video/releases/latest) · [**浏览源码**](arcade-science-video) · [**科学资料**](arcade-science-video/references/body.md)
+[**下载完整 Skill**](packages/arcade-science-video.zip) · [**查看发布包**](https://github.com/appleboluo/bl_arcade/releases/latest) · [**浏览源码**](arcade-science-video) · [**科学资料**](arcade-science-video/references/body.md)
 
 | 血管止血 | 白细胞追击 | 红细胞送氧 | 气道清灰 | 瞳孔调光 |
 |:---:|:---:|:---:|:---:|:---:|
@@ -10,7 +10,7 @@
 
 ## 用智能体生成
 
-下载 [arcade-science-video.zip](https://github.com/appleboluo/arcade-science-video/releases/latest/download/arcade-science-video.zip)。在支持上传技能的客户端导入 ZIP，或把解压后的 `arcade-science-video` 文件夹放进客户端的技能目录。确认里面第一层能看到 `SKILL.md`。需要能运行 Python 和 FFmpeg 的本地环境。
+下载 [arcade-science-video.zip](https://github.com/appleboluo/bl_arcade/releases/latest/download/arcade-science-video.zip)。在支持上传技能的客户端导入 ZIP，或把解压后的 `arcade-science-video` 文件夹放进客户端的技能目录。确认里面第一层能看到 `SKILL.md`。需要能运行 Python 和 FFmpeg 的本地环境。
 
 > 用像素街机科普 Skill 做一条白细胞吞细菌的短片。直接用人体小队第 2 关，导出竖屏视频和封面。
 
